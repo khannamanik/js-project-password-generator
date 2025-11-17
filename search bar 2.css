@@ -1,0 +1,28 @@
+.search{
+font-size: 30px;
+margin-bottom: 30px;
+margin-left: 40%;
+margin-top: 20px;
+}
+input{
+	width: 280px;
+	height: 50px;
+	padding: 5px;
+	font-size: 20px;
+}
+*{
+	margin: 0;
+	padding: 0;
+}
+.user{
+	margin-left: 40%;
+	
+    
+}
+.card{
+	width: 30%;
+	border: black solid 3px;
+	padding: 10px;
+	margin-bottom: 5px;
+	
+}
